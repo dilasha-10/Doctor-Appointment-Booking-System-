@@ -1,0 +1,1 @@
+<?php /**PATH /home/dada/Documents/University/4th Semester/Collab/Dockbook/views/pages/login.blade.php ENDPATH**/ ?>
